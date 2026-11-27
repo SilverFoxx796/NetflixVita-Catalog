@@ -1,7 +1,7 @@
 {
   "version": 1,
   "titles": [
-    {"id":0,"type":"tv","title":"Stranger Things","genre":"Sci-Fi / Horror","year":2016,"format":"TV Series","description":"A group of friends uncover mysterious events in their small Indiana town.","poster":"stranger_things.png"},
+    {"id":0,"type":"tv","title":"Stranger Things TEST","genre":"Sci-Fi / Horror","year":2016,"format":"TV Series","description":"A group of friends uncover mysterious events in their small Indiana town.","poster":"stranger_things.png"},
     {"id":1,"type":"tv","title":"Wednesday","genre":"Mystery / Comedy","year":2022,"format":"TV Series","description":"A teenage girl investigates strange mysteries at a strange new school.","poster":"wednesday.png"},
     {"id":2,"type":"tv","title":"Black Mirror","genre":"Science Fiction","year":2011,"format":"TV Series","description":"Stories exploring technology and human nature and their consequences.","poster":"black_mirror.png"},
     {"id":3,"type":"tv","title":"The Witcher","genre":"Fantasy / Adventure","year":2019,"format":"TV Series","description":"A monster hunter travels a dangerous fantasy world filled with dangerous creatures.","poster":"the_witcher.png"},

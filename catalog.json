@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "titles": [
+    {"id":0,"type":"tv","title":"Stranger Things","genre":"Sci-Fi / Horror","year":2016,"format":"TV Series","description":"A group of friends uncover mysterious events in their small Indiana town.","poster":"stranger_things.png"},
+    {"id":1,"type":"tv","title":"Wednesday","genre":"Mystery / Comedy","year":2022,"format":"TV Series","description":"A teenage girl investigates strange mysteries at a strange new school.","poster":"wednesday.png"},
+    {"id":2,"type":"tv","title":"Black Mirror","genre":"Science Fiction","year":2011,"format":"TV Series","description":"Stories exploring technology and human nature and their consequences.","poster":"black_mirror.png"},
+    {"id":3,"type":"tv","title":"The Witcher","genre":"Fantasy / Adventure","year":2019,"format":"TV Series","description":"A monster hunter travels a dangerous fantasy world filled with dangerous creatures.","poster":"the_witcher.png"},
+    {"id":4,"type":"tv","title":"Squid Game","genre":"Thriller / Drama","year":2021,"format":"TV Series","description":"Contestants enter a deadly survival competition with an enormous cash prize.","poster":"squid_game.png"},
+    {"id":5,"type":"movie","title":"Red Notice","genre":"Action / Comedy","year":2021,"format":"Feature Film","description":"Two strangers become involved in an unusual heist that brings unexpected consequences.","poster":"red_notice.png"},
+    {"id":6,"type":"movie","title":"The Gray Man","genre":"Action / Thriller","year":2022,"format":"Feature Film","description":"A black-market mercenary takes on a dangerous mission across a dangerous international border.","poster":"the_gray_man.png"},
+    {"id":7,"type":"movie","title":"Extraction","genre":"Action / Thriller","year":2020,"format":"Feature Film","description":"A rescue mission turns into a fight for survival against overwhelming odds.","poster":"extraction.png"},
+    {"id":8,"type":"movie","title":"Bird Box","genre":"Horror / Thriller","year":2018,"format":"Feature Film","description":"A mysterious force threatens humanity where survival means avoiding what you see.","poster":"bird_box.png"},
+    {"id":9,"type":"movie","title":"Enola Holmes","genre":"Mystery / Adventure","year":2020,"format":"Feature Film","description":"A young detective investigates a family mystery involving secrets and deception.","poster":"enola_holmes.png"}
+  ]
+}
